@@ -1,0 +1,12 @@
+[package]
+name = "rust_wallet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Padrão para gerar as 12 palavras
+bip39 = "2.0"
+# Números aleatórios seguros
+rand = "0.8"
+# Para transformar bytes em texto hexadecimal
+hex = "0.4"
